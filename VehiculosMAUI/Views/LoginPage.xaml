@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="VehiculosMAUI.Pages.LoginPage"
+             Title="LoginPage">
+    <VerticalStackLayout Padding="10">
+        <Button Text="Login" HorizontalOptions="End" Margin="10,10,10,10" Clicked="Login_Clicked"/>
+        <Entry x:Name="txtUsuario" Placeholder="Usuario" Margin="10,10,10,10"/>
+        <Entry x:Name="txtPassword" Placeholder="Contraseña" IsPassword="True" Margin="10,10,10,10"/>
+        <Label x:Name="lblToken" Margin="10,10,10,10"></Label>
+    </VerticalStackLayout>
+</ContentPage>

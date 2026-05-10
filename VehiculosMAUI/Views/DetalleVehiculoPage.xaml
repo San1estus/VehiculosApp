@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="VehiculosMAUI.Views.DetalleVehiculoPage"
+             Title="DetalleVehiculoPage">
+    <VerticalStackLayout Padding="20" Spacing="10">
+
+        <Label x:Name="lblPlacas" Text="Placas:" />
+        <Label x:Name="lblMarca" Text="Marca:" />
+        <Label x:Name="lblModelo" Text="Modelo:" />
+        <Label x:Name="lblYear" Text="Año:" />
+
+        <Button Text="Ver Historial" />
+        <Button Text="Agregar Mantenimiento" />
+        <HorizontalStackLayout Spacing="10">
+            <Button Text="Editar" x:Name="btnEditar" />
+            <Button Text="Eliminar" x:Name="btnEliminar" />
+        </HorizontalStackLayout>
+
+    </VerticalStackLayout>
+</ContentPage>

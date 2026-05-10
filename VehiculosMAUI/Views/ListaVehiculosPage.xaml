@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="VehiculosMAUI.Views.ListaVehiculosPage"
+             Title="ListaVehiculosPage">
+    <VerticalStackLayout Padding="10">
+        <Button Text="Agregar Vehículo" HorizontalOptions="End" Margin="0,0,0,10" Clicked="Agregar_Clicked"/>
+
+        <SearchBar x:Name="searchBar" Placeholder="Buscar vehículo..." />
+
+        <CollectionView x:Name="collectionViewVehiculos" SelectionMode="Single">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame BorderColor="Gray" Margin="5">
+                        <VerticalStackLayout>
+                            <Label Text="{Binding DisplayTitle}" FontAttributes="Bold"/>
+                            <Label Text="{Binding DisplayDetails}" />
+                            <HorizontalStackLayout Spacing="10">
+                                <Button Text="Ver Detalle" Clicked="Detalle_Clicked" CommandParameter="{Binding Id}" />
+                                <Button Text="Editar" Clicked="Editar_Clicked" CommandParameter="{Binding Id}" />
+                                <Button Text="Eliminar" Clicked="Eliminar_Clicked" CommandParameter="{Binding Id}" />
+                            </HorizontalStackLayout>
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </VerticalStackLayout>
+</ContentPage>

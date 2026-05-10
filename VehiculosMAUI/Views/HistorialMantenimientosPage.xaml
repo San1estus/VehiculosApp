@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="VehiculosMAUI.Views.HistorialMantenimientosPage"
+             Title="HistorialMantenimientosPage">
+    <CollectionView x:Name="collectionViewMantenimientos">
+        <CollectionView.ItemTemplate>
+            <DataTemplate>
+                <Frame Margin="5">
+                    <VerticalStackLayout>
+                        <Label Text="{Binding}" />
+                    </VerticalStackLayout>
+                </Frame>
+            </DataTemplate>
+        </CollectionView.ItemTemplate>
+    </CollectionView>
+</ContentPage>

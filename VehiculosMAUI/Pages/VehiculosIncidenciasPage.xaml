@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="VehiculosMAUI.Pages.VehiculosIncidenciasPage"
+             Title="Vehículos con más incidencias">
+    <VerticalStackLayout Padding="16" Spacing="10">
+
+        <Frame BorderColor="Gray" Padding="10">
+            <Label Text="ABC123 - 5 fallas" VerticalOptions="Center" />
+        </Frame>
+
+        <Frame BorderColor="Gray" Padding="10">
+            <Label Text="XY456 - 3 fallas" VerticalOptions="Center" />
+        </Frame>
+
+        <Button Text="Ver Reporte" Margin="0,20,0,0"/>
+
+    </VerticalStackLayout>
+</ContentPage>
